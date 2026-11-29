@@ -12,7 +12,7 @@ If you find my contributions to the PHP community valuable, I invite you to show
 
 #### 👷 Check out what I'm currently working on
 
-- [sebastianbergmann/phpunit](https://github.com/sebastianbergmann/phpunit) - The PHP Unit Testing framework. (3 days ago)
+- [sebastianbergmann/phpunit](https://github.com/sebastianbergmann/phpunit) - The PHP Unit Testing framework. (today)
 - [sebastianbergmann/php-code-coverage](https://github.com/sebastianbergmann/php-code-coverage) - Library that provides collection, processing, and rendering functionality for PHP code coverage information. (3 days ago)
 - [sebastianbergmann/phpunit-website](https://github.com/sebastianbergmann/phpunit-website) - https://phpunit.de/ (4 days ago)
 - [sebastianbergmann/recursion-context](https://github.com/sebastianbergmann/recursion-context) - Provides functionality to recursively process PHP variables (5 days ago)
@@ -27,7 +27,7 @@ If you find my contributions to the PHP community valuable, I invite you to show
 
 #### 🔭 Latest releases I've contributed to
 
-- [infection/infection](https://github.com/infection/infection) ([0.35.13](https://github.com/infection/infection/releases/tag/0.35.13), 1 day ago) - PHP Mutation Testing library
+- [infection/infection](https://github.com/infection/infection) ([0.35.14](https://github.com/infection/infection/releases/tag/0.35.14), today) - PHP Mutation Testing library
 - [nikic/PHP-Parser](https://github.com/nikic/PHP-Parser) ([v5.10.0](https://github.com/nikic/PHP-Parser/releases/tag/v5.10.0), 1 day ago) - A PHP parser written in PHP
 - [php/php-src](https://github.com/php/php-src) ([php-8.4.28](https://github.com/php/php-src/releases/tag/php-8.4.28), 1 week ago) - The PHP Interpreter
 - [sebastianbergmann/phpunit](https://github.com/sebastianbergmann/phpunit) ([13.4.8](https://github.com/sebastianbergmann/phpunit/releases/tag/13.4.8), 1 week ago) - The PHP Unit Testing framework.
