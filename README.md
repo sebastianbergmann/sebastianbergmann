@@ -27,6 +27,7 @@ If you find my contributions to the PHP community valuable, I invite you to show
 
 #### 🔭 Latest releases I've contributed to
 
+- [phpstan/phpstan-phpunit](https://github.com/phpstan/phpstan-phpunit) ([2.1.8](https://github.com/phpstan/phpstan-phpunit/releases/tag/2.1.8), today) - PHPUnit extensions and rules for PHPStan
 - [JetBrains/phpstorm-stubs](https://github.com/JetBrains/phpstorm-stubs) ([v2026.3.1](https://github.com/JetBrains/phpstorm-stubs/releases/tag/v2026.3.1), 1 day ago) - PHP runtime &amp; extensions header files for PhpStorm
 - [sebastianbergmann/csv-parser](https://github.com/sebastianbergmann/csv-parser) ([2.0.1](https://github.com/sebastianbergmann/csv-parser/releases/tag/2.0.1), 1 day ago) - Library for type-safe parsing of CSV files
 - [sebastianbergmann/phpcov](https://github.com/sebastianbergmann/phpcov) ([13.3.1](https://github.com/sebastianbergmann/phpcov/releases/tag/13.3.1), 1 day ago) - TextUI frontend for php-code-coverage
@@ -34,7 +35,6 @@ If you find my contributions to the PHP community valuable, I invite you to show
 - [sebastianbergmann/phpunit](https://github.com/sebastianbergmann/phpunit) ([13.5.1](https://github.com/sebastianbergmann/phpunit/releases/tag/13.5.1), 1 day ago) - The PHP Unit Testing framework.
 - [sebastianbergmann/php-code-coverage](https://github.com/sebastianbergmann/php-code-coverage) ([14.6.0](https://github.com/sebastianbergmann/php-code-coverage/releases/tag/14.6.0), 1 day ago) - Library that provides collection, processing, and rendering functionality for PHP code coverage information.
 - [signalkraft/mypyllant-component](https://github.com/signalkraft/mypyllant-component) ([v0.9.21](https://github.com/signalkraft/mypyllant-component/releases/tag/v0.9.21), 2 days ago) - Home Assistant component for the myVAILLANT API, controls Vaillant devices such as aroTHERM heatpumps and ecoTEC boilers
-- [phpstan/phpstan-phpunit](https://github.com/phpstan/phpstan-phpunit) ([2.1.7](https://github.com/phpstan/phpstan-phpunit/releases/tag/2.1.7), 2 days ago) - PHPUnit extensions and rules for PHPStan
 - [infection/infection](https://github.com/infection/infection) ([0.35.15](https://github.com/infection/infection/releases/tag/0.35.15), 4 days ago) - PHP Mutation Testing library
 - [nikic/PHP-Parser](https://github.com/nikic/PHP-Parser) ([v5.10.0](https://github.com/nikic/PHP-Parser/releases/tag/v5.10.0), 1 week ago) - A PHP parser written in PHP
 
