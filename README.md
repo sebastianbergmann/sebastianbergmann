@@ -12,30 +12,30 @@ If you find my contributions to the PHP community valuable, I invite you to show
 
 #### 👷 Check out what I'm currently working on
 
-- [sebastianbergmann/mysqli-wrapper](https://github.com/sebastianbergmann/mysqli-wrapper) - Wrapper around PHP&#39;s mysqli extension (1 day ago)
-- [sebastianbergmann/rattle](https://github.com/sebastianbergmann/rattle) - Coverage-guided fuzzer for PHP code that is built on choice sequences (1 day ago)
-- [sebastianbergmann/php-code-coverage](https://github.com/sebastianbergmann/php-code-coverage) - Library that provides collection, processing, and rendering functionality for PHP code coverage information. (1 day ago)
-- [ThePHPF/thephp.foundation](https://github.com/ThePHPF/thephp.foundation) -  (1 day ago)
-- [sebastianbergmann/comparator](https://github.com/sebastianbergmann/comparator) - Provides the functionality to compare PHP values for equality. (1 day ago)
-- [sebastianbergmann/phpcov](https://github.com/sebastianbergmann/phpcov) - TextUI frontend for php-code-coverage (1 day ago)
-- [sebastianbergmann/phpunit-otr-report](https://github.com/sebastianbergmann/phpunit-otr-report) - Generates reports from test result data in the Open Test Reporting (OTR) format produced by PHPUnit (1 day ago)
-- [sebastianbergmann/choice-sequence](https://github.com/sebastianbergmann/choice-sequence) - Library for drawing, replaying, shrinking, and storing choice sequences (1 day ago)
-- [sebastianbergmann/raytracer](https://github.com/sebastianbergmann/raytracer) - Code written while reading the book &#34;The Ray Tracer Challenge: A Test-Driven Guide to Your First 3D Renderer&#34; by Jamis Buck. (1 day ago)
-- [sebastianbergmann/environment](https://github.com/sebastianbergmann/environment) - Provides functionality that helps writing PHP code that has runtime-specific execution paths (1 day ago)
+- [sebastianbergmann/phpunit](https://github.com/sebastianbergmann/phpunit) - The PHP Unit Testing framework. (today)
+- [sebastianbergmann/rattle](https://github.com/sebastianbergmann/rattle) - Coverage-guided fuzzer for PHP code that is built on choice sequences (today)
+- [sebastianbergmann/phpunit-rattle-corpus](https://github.com/sebastianbergmann/phpunit-rattle-corpus) - PHPUnit test runner extension that copies the counterexamples of falsified properties into the corpus of rattle (today)
+- [sebastianbergmann/php-text-template](https://github.com/sebastianbergmann/php-text-template) - A simple template engine. (2 days ago)
+- [sebastianbergmann/comparator](https://github.com/sebastianbergmann/comparator) - Provides the functionality to compare PHP values for equality. (2 days ago)
+- [sebastianbergmann/phpcov](https://github.com/sebastianbergmann/phpcov) - TextUI frontend for php-code-coverage (2 days ago)
+- [sebastianbergmann/phpunit-otr-report](https://github.com/sebastianbergmann/phpunit-otr-report) - Generates reports from test result data in the Open Test Reporting (OTR) format produced by PHPUnit (2 days ago)
+- [ThePHPF/thephp.foundation](https://github.com/ThePHPF/thephp.foundation) -  (2 days ago)
+- [sebastianbergmann/raytracer](https://github.com/sebastianbergmann/raytracer) - Code written while reading the book &#34;The Ray Tracer Challenge: A Test-Driven Guide to Your First 3D Renderer&#34; by Jamis Buck. (2 days ago)
+- [sebastianbergmann/environment](https://github.com/sebastianbergmann/environment) - Provides functionality that helps writing PHP code that has runtime-specific execution paths (2 days ago)
 
 ---
 
 #### 🔭 Latest releases I've contributed to
 
-- [signalkraft/mypyllant-component](https://github.com/signalkraft/mypyllant-component) ([v0.9.23](https://github.com/signalkraft/mypyllant-component/releases/tag/v0.9.23), 1 day ago) - Home Assistant component for the myVAILLANT API, controls Vaillant devices such as aroTHERM heatpumps and ecoTEC boilers
-- [sebastianbergmann/phpunit](https://github.com/sebastianbergmann/phpunit) ([13.5.2](https://github.com/sebastianbergmann/phpunit/releases/tag/13.5.2), 1 day ago) - The PHP Unit Testing framework.
-- [sebastianbergmann/php-code-coverage](https://github.com/sebastianbergmann/php-code-coverage) ([14.6.1](https://github.com/sebastianbergmann/php-code-coverage/releases/tag/14.6.1), 1 day ago) - Library that provides collection, processing, and rendering functionality for PHP code coverage information.
-- [phpstan/phpstan-phpunit](https://github.com/phpstan/phpstan-phpunit) ([2.1.10](https://github.com/phpstan/phpstan-phpunit/releases/tag/2.1.10), 1 day ago) - PHPUnit extensions and rules for PHPStan
-- [giorgiosironi/eris](https://github.com/giorgiosironi/eris) ([1.4.0](https://github.com/giorgiosironi/eris/releases/tag/1.4.0), 2 days ago) - Eris is a porting of Quickcheck and property-based testing tools to the PHP and PHPUnit ecosystem.
-- [JetBrains/phpstorm-stubs](https://github.com/JetBrains/phpstorm-stubs) ([v2026.3.1](https://github.com/JetBrains/phpstorm-stubs/releases/tag/v2026.3.1), 5 days ago) - PHP runtime &amp; extensions header files for PhpStorm
-- [sebastianbergmann/csv-parser](https://github.com/sebastianbergmann/csv-parser) ([2.0.1](https://github.com/sebastianbergmann/csv-parser/releases/tag/2.0.1), 5 days ago) - Library for type-safe parsing of CSV files
-- [sebastianbergmann/phpcov](https://github.com/sebastianbergmann/phpcov) ([13.3.1](https://github.com/sebastianbergmann/phpcov/releases/tag/13.3.1), 5 days ago) - TextUI frontend for php-code-coverage
-- [sebastianbergmann/phpunit-otr-report](https://github.com/sebastianbergmann/phpunit-otr-report) ([1.1.0](https://github.com/sebastianbergmann/phpunit-otr-report/releases/tag/1.1.0), 5 days ago) - Generates reports from test result data in the Open Test Reporting (OTR) format produced by PHPUnit
+- [signalkraft/mypyllant-component](https://github.com/signalkraft/mypyllant-component) ([v0.9.23](https://github.com/signalkraft/mypyllant-component/releases/tag/v0.9.23), 2 days ago) - Home Assistant component for the myVAILLANT API, controls Vaillant devices such as aroTHERM heatpumps and ecoTEC boilers
+- [sebastianbergmann/phpunit](https://github.com/sebastianbergmann/phpunit) ([13.5.2](https://github.com/sebastianbergmann/phpunit/releases/tag/13.5.2), 2 days ago) - The PHP Unit Testing framework.
+- [sebastianbergmann/php-code-coverage](https://github.com/sebastianbergmann/php-code-coverage) ([14.6.1](https://github.com/sebastianbergmann/php-code-coverage/releases/tag/14.6.1), 2 days ago) - Library that provides collection, processing, and rendering functionality for PHP code coverage information.
+- [phpstan/phpstan-phpunit](https://github.com/phpstan/phpstan-phpunit) ([2.1.10](https://github.com/phpstan/phpstan-phpunit/releases/tag/2.1.10), 2 days ago) - PHPUnit extensions and rules for PHPStan
+- [giorgiosironi/eris](https://github.com/giorgiosironi/eris) ([1.4.0](https://github.com/giorgiosironi/eris/releases/tag/1.4.0), 3 days ago) - Eris is a porting of Quickcheck and property-based testing tools to the PHP and PHPUnit ecosystem.
+- [JetBrains/phpstorm-stubs](https://github.com/JetBrains/phpstorm-stubs) ([v2026.3.1](https://github.com/JetBrains/phpstorm-stubs/releases/tag/v2026.3.1), 6 days ago) - PHP runtime &amp; extensions header files for PhpStorm
+- [sebastianbergmann/csv-parser](https://github.com/sebastianbergmann/csv-parser) ([2.0.1](https://github.com/sebastianbergmann/csv-parser/releases/tag/2.0.1), 6 days ago) - Library for type-safe parsing of CSV files
+- [sebastianbergmann/phpcov](https://github.com/sebastianbergmann/phpcov) ([13.3.1](https://github.com/sebastianbergmann/phpcov/releases/tag/13.3.1), 6 days ago) - TextUI frontend for php-code-coverage
+- [sebastianbergmann/phpunit-otr-report](https://github.com/sebastianbergmann/phpunit-otr-report) ([1.1.0](https://github.com/sebastianbergmann/phpunit-otr-report/releases/tag/1.1.0), 6 days ago) - Generates reports from test result data in the Open Test Reporting (OTR) format produced by PHPUnit
 - [infection/infection](https://github.com/infection/infection) ([0.35.15](https://github.com/infection/infection/releases/tag/0.35.15), 1 week ago) - PHP Mutation Testing library
 
 ---
