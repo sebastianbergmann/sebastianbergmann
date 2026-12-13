@@ -27,6 +27,7 @@ If you find my contributions to the PHP community valuable, I invite you to show
 
 #### 🔭 Latest releases I've contributed to
 
+- [infection/infection](https://github.com/infection/infection) ([0.35.16](https://github.com/infection/infection/releases/tag/0.35.16), today) - PHP Mutation Testing library
 - [signalkraft/mypyllant-component](https://github.com/signalkraft/mypyllant-component) ([v0.9.24](https://github.com/signalkraft/mypyllant-component/releases/tag/v0.9.24), 1 day ago) - Home Assistant component for the myVAILLANT API, controls Vaillant devices such as aroTHERM heatpumps and ecoTEC boilers
 - [humbug/php-scoper](https://github.com/humbug/php-scoper) ([0.19.0](https://github.com/humbug/php-scoper/releases/tag/0.19.0), 2 days ago) - 🔨 Prefixes all PHP namespaces in a file/directory to isolate the code bundled in PHARs.
 - [phpstan/phpstan-phpunit](https://github.com/phpstan/phpstan-phpunit) ([2.1.11](https://github.com/phpstan/phpstan-phpunit/releases/tag/2.1.11), 2 days ago) - PHPUnit extensions and rules for PHPStan
@@ -36,7 +37,6 @@ If you find my contributions to the PHP community valuable, I invite you to show
 - [JetBrains/phpstorm-stubs](https://github.com/JetBrains/phpstorm-stubs) ([v2026.3.1](https://github.com/JetBrains/phpstorm-stubs/releases/tag/v2026.3.1), 1 week ago) - PHP runtime &amp; extensions header files for PhpStorm
 - [sebastianbergmann/csv-parser](https://github.com/sebastianbergmann/csv-parser) ([2.0.1](https://github.com/sebastianbergmann/csv-parser/releases/tag/2.0.1), 1 week ago) - Library for type-safe parsing of CSV files
 - [sebastianbergmann/phpcov](https://github.com/sebastianbergmann/phpcov) ([13.3.1](https://github.com/sebastianbergmann/phpcov/releases/tag/13.3.1), 1 week ago) - TextUI frontend for php-code-coverage
-- [sebastianbergmann/phpunit-otr-report](https://github.com/sebastianbergmann/phpunit-otr-report) ([1.1.0](https://github.com/sebastianbergmann/phpunit-otr-report/releases/tag/1.1.0), 1 week ago) - Generates reports from test result data in the Open Test Reporting (OTR) format produced by PHPUnit
 
 ---
 
