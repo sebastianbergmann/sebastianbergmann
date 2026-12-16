@@ -27,10 +27,10 @@ If you find my contributions to the PHP community valuable, I invite you to show
 
 #### 🔭 Latest releases I've contributed to
 
+- [signalkraft/mypyllant-component](https://github.com/signalkraft/mypyllant-component) ([v0.9.26](https://github.com/signalkraft/mypyllant-component/releases/tag/v0.9.26), today) - Home Assistant component for the myVAILLANT API, controls Vaillant devices such as aroTHERM heatpumps and ecoTEC boilers
 - [sebastianbergmann/phpunit](https://github.com/sebastianbergmann/phpunit) ([13.5.4](https://github.com/sebastianbergmann/phpunit/releases/tag/13.5.4), today) - The PHP Unit Testing framework.
 - [sebastianbergmann/php-code-coverage](https://github.com/sebastianbergmann/php-code-coverage) ([14.6.3](https://github.com/sebastianbergmann/php-code-coverage/releases/tag/14.6.3), today) - Library that provides collection, processing, and rendering functionality for PHP code coverage information.
 - [sebastianbergmann/complexity](https://github.com/sebastianbergmann/complexity) ([6.0.1](https://github.com/sebastianbergmann/complexity/releases/tag/6.0.1), 1 day ago) - Library for calculating the complexity of PHP code units
-- [signalkraft/mypyllant-component](https://github.com/signalkraft/mypyllant-component) ([v0.9.26b3](https://github.com/signalkraft/mypyllant-component/releases/tag/v0.9.26b3), 2 days ago) - Home Assistant component for the myVAILLANT API, controls Vaillant devices such as aroTHERM heatpumps and ecoTEC boilers
 - [sebastianbergmann/comparator](https://github.com/sebastianbergmann/comparator) ([8.4.1](https://github.com/sebastianbergmann/comparator/releases/tag/8.4.1), 2 days ago) - Provides the functionality to compare PHP values for equality.
 - [infection/infection](https://github.com/infection/infection) ([0.35.16](https://github.com/infection/infection/releases/tag/0.35.16), 3 days ago) - PHP Mutation Testing library
 - [humbug/php-scoper](https://github.com/humbug/php-scoper) ([0.19.0](https://github.com/humbug/php-scoper/releases/tag/0.19.0), 5 days ago) - 🔨 Prefixes all PHP namespaces in a file/directory to isolate the code bundled in PHARs.
