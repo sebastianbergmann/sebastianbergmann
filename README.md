@@ -27,9 +27,9 @@ If you find my contributions to the PHP community valuable, I invite you to show
 
 #### 🔭 Latest releases I've contributed to
 
+- [signalkraft/mypyllant-component](https://github.com/signalkraft/mypyllant-component) ([v0.9.27](https://github.com/signalkraft/mypyllant-component/releases/tag/v0.9.27), today) - Home Assistant component for the myVAILLANT API, controls Vaillant devices such as aroTHERM heatpumps and ecoTEC boilers
 - [php/php-src](https://github.com/php/php-src) ([php-8.5.14](https://github.com/php/php-src/releases/tag/php-8.5.14), 2 days ago) - The PHP Interpreter
 - [sebastianbergmann/php-code-coverage](https://github.com/sebastianbergmann/php-code-coverage) ([14.6.4](https://github.com/sebastianbergmann/php-code-coverage/releases/tag/14.6.4), 2 days ago) - Library that provides collection, processing, and rendering functionality for PHP code coverage information.
-- [signalkraft/mypyllant-component](https://github.com/signalkraft/mypyllant-component) ([v0.9.26](https://github.com/signalkraft/mypyllant-component/releases/tag/v0.9.26), 3 days ago) - Home Assistant component for the myVAILLANT API, controls Vaillant devices such as aroTHERM heatpumps and ecoTEC boilers
 - [sebastianbergmann/phpunit](https://github.com/sebastianbergmann/phpunit) ([13.5.4](https://github.com/sebastianbergmann/phpunit/releases/tag/13.5.4), 3 days ago) - The PHP Unit Testing framework.
 - [sebastianbergmann/complexity](https://github.com/sebastianbergmann/complexity) ([6.0.1](https://github.com/sebastianbergmann/complexity/releases/tag/6.0.1), 4 days ago) - Library for calculating the complexity of PHP code units
 - [sebastianbergmann/comparator](https://github.com/sebastianbergmann/comparator) ([8.4.1](https://github.com/sebastianbergmann/comparator/releases/tag/8.4.1), 5 days ago) - Provides the functionality to compare PHP values for equality.
