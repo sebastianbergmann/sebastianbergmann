@@ -12,14 +12,14 @@ If you find my contributions to the PHP community valuable, I invite you to show
 
 #### 👷 Check out what I'm currently working on
 
-- [sebastianbergmann/phpunit](https://github.com/sebastianbergmann/phpunit) - The PHP Unit Testing framework. (today)
-- [sebastianbergmann/raytracer](https://github.com/sebastianbergmann/raytracer) - Code written while reading the book &#34;The Ray Tracer Challenge: A Test-Driven Guide to Your First 3D Renderer&#34; by Jamis Buck. (today)
-- [ergebnis/phpstan-rules](https://github.com/ergebnis/phpstan-rules) - 👓 Provides a composer package with rules for phpstan/phpstan. (1 day ago)
-- [sebastianbergmann/phpcov](https://github.com/sebastianbergmann/phpcov) - TextUI frontend for php-code-coverage (1 day ago)
-- [sebastianbergmann/csv-parser](https://github.com/sebastianbergmann/csv-parser) - Library for type-safe parsing of CSV files (1 day ago)
-- [sebastianbergmann/php-code-coverage](https://github.com/sebastianbergmann/php-code-coverage) - Library that provides collection, processing, and rendering functionality for PHP code coverage information. (1 day ago)
-- [sebastianbergmann/diff](https://github.com/sebastianbergmann/diff) - Diff implementation (3 days ago)
-- [sebastianbergmann/phpunit-website](https://github.com/sebastianbergmann/phpunit-website) - https://phpunit.de/ (3 days ago)
+- [sebastianbergmann/phpunit](https://github.com/sebastianbergmann/phpunit) - The PHP Unit Testing framework. (1 day ago)
+- [sebastianbergmann/raytracer](https://github.com/sebastianbergmann/raytracer) - Code written while reading the book &#34;The Ray Tracer Challenge: A Test-Driven Guide to Your First 3D Renderer&#34; by Jamis Buck. (1 day ago)
+- [ergebnis/phpstan-rules](https://github.com/ergebnis/phpstan-rules) - 👓 Provides a composer package with rules for phpstan/phpstan. (2 days ago)
+- [sebastianbergmann/phpcov](https://github.com/sebastianbergmann/phpcov) - TextUI frontend for php-code-coverage (2 days ago)
+- [sebastianbergmann/csv-parser](https://github.com/sebastianbergmann/csv-parser) - Library for type-safe parsing of CSV files (2 days ago)
+- [sebastianbergmann/php-code-coverage](https://github.com/sebastianbergmann/php-code-coverage) - Library that provides collection, processing, and rendering functionality for PHP code coverage information. (2 days ago)
+- [sebastianbergmann/diff](https://github.com/sebastianbergmann/diff) - Diff implementation (4 days ago)
+- [sebastianbergmann/phpunit-website](https://github.com/sebastianbergmann/phpunit-website) - https://phpunit.de/ (4 days ago)
 - [sebastianbergmann/complexity](https://github.com/sebastianbergmann/complexity) - Library for calculating the complexity of PHP code units (1 week ago)
 - [sebastianbergmann/comparator](https://github.com/sebastianbergmann/comparator) - Provides the functionality to compare PHP values for equality. (1 week ago)
 
@@ -27,12 +27,12 @@ If you find my contributions to the PHP community valuable, I invite you to show
 
 #### 🔭 Latest releases I've contributed to
 
-- [sebastianbergmann/phpunit](https://github.com/sebastianbergmann/phpunit) ([13.5.5](https://github.com/sebastianbergmann/phpunit/releases/tag/13.5.5), 1 day ago) - The PHP Unit Testing framework.
-- [sebastianbergmann/php-code-coverage](https://github.com/sebastianbergmann/php-code-coverage) ([14.7.0](https://github.com/sebastianbergmann/php-code-coverage/releases/tag/14.7.0), 1 day ago) - Library that provides collection, processing, and rendering functionality for PHP code coverage information.
-- [ergebnis/phpstan-rules](https://github.com/ergebnis/phpstan-rules) ([2.21.0](https://github.com/ergebnis/phpstan-rules/releases/tag/2.21.0), 1 day ago) - 👓 Provides a composer package with rules for phpstan/phpstan.
-- [sebastianbergmann/diff](https://github.com/sebastianbergmann/diff) ([9.0.2](https://github.com/sebastianbergmann/diff/releases/tag/9.0.2), 3 days ago) - Diff implementation
-- [signalkraft/mypyllant-component](https://github.com/signalkraft/mypyllant-component) ([v0.9.27](https://github.com/signalkraft/mypyllant-component/releases/tag/v0.9.27), 4 days ago) - Home Assistant component for the myVAILLANT API, controls Vaillant devices such as aroTHERM heatpumps and ecoTEC boilers
-- [php/php-src](https://github.com/php/php-src) ([php-8.5.14](https://github.com/php/php-src/releases/tag/php-8.5.14), 6 days ago) - The PHP Interpreter
+- [sebastianbergmann/phpunit](https://github.com/sebastianbergmann/phpunit) ([13.5.5](https://github.com/sebastianbergmann/phpunit/releases/tag/13.5.5), 2 days ago) - The PHP Unit Testing framework.
+- [sebastianbergmann/php-code-coverage](https://github.com/sebastianbergmann/php-code-coverage) ([14.7.0](https://github.com/sebastianbergmann/php-code-coverage/releases/tag/14.7.0), 2 days ago) - Library that provides collection, processing, and rendering functionality for PHP code coverage information.
+- [ergebnis/phpstan-rules](https://github.com/ergebnis/phpstan-rules) ([2.21.0](https://github.com/ergebnis/phpstan-rules/releases/tag/2.21.0), 2 days ago) - 👓 Provides a composer package with rules for phpstan/phpstan.
+- [sebastianbergmann/diff](https://github.com/sebastianbergmann/diff) ([9.0.2](https://github.com/sebastianbergmann/diff/releases/tag/9.0.2), 4 days ago) - Diff implementation
+- [signalkraft/mypyllant-component](https://github.com/signalkraft/mypyllant-component) ([v0.9.27](https://github.com/signalkraft/mypyllant-component/releases/tag/v0.9.27), 5 days ago) - Home Assistant component for the myVAILLANT API, controls Vaillant devices such as aroTHERM heatpumps and ecoTEC boilers
+- [php/php-src](https://github.com/php/php-src) ([php-8.5.14](https://github.com/php/php-src/releases/tag/php-8.5.14), 1 week ago) - The PHP Interpreter
 - [sebastianbergmann/complexity](https://github.com/sebastianbergmann/complexity) ([6.0.1](https://github.com/sebastianbergmann/complexity/releases/tag/6.0.1), 1 week ago) - Library for calculating the complexity of PHP code units
 - [sebastianbergmann/comparator](https://github.com/sebastianbergmann/comparator) ([8.4.1](https://github.com/sebastianbergmann/comparator/releases/tag/8.4.1), 1 week ago) - Provides the functionality to compare PHP values for equality.
 - [infection/infection](https://github.com/infection/infection) ([0.35.16](https://github.com/infection/infection/releases/tag/0.35.16), 1 week ago) - PHP Mutation Testing library
