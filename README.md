@@ -27,13 +27,13 @@ If you find my contributions to the PHP community valuable, I invite you to show
 
 #### 🔭 Latest releases I've contributed to
 
+- [signalkraft/mypyllant-component](https://github.com/signalkraft/mypyllant-component) ([v0.9.28](https://github.com/signalkraft/mypyllant-component/releases/tag/v0.9.28), today) - Home Assistant component for the myVAILLANT API, controls Vaillant devices such as aroTHERM heatpumps and ecoTEC boilers
 - [sebastianbergmann/phpcov](https://github.com/sebastianbergmann/phpcov) ([13.3.2](https://github.com/sebastianbergmann/phpcov/releases/tag/13.3.2), 1 day ago) - TextUI frontend for php-code-coverage
 - [sebastianbergmann/phpunit](https://github.com/sebastianbergmann/phpunit) ([13.5.6](https://github.com/sebastianbergmann/phpunit/releases/tag/13.5.6), 2 days ago) - The PHP Unit Testing framework.
 - [sebastianbergmann/php-code-coverage](https://github.com/sebastianbergmann/php-code-coverage) ([14.7.2](https://github.com/sebastianbergmann/php-code-coverage/releases/tag/14.7.2), 2 days ago) - Library that provides collection, processing, and rendering functionality for PHP code coverage information.
 - [sebastianbergmann/global-state](https://github.com/sebastianbergmann/global-state) ([9.0.3](https://github.com/sebastianbergmann/global-state/releases/tag/9.0.3), 2 days ago) - Snapshotting of global state, factored out of PHPUnit into a stand-alone component
 - [ergebnis/phpstan-rules](https://github.com/ergebnis/phpstan-rules) ([2.21.0](https://github.com/ergebnis/phpstan-rules/releases/tag/2.21.0), 5 days ago) - 👓 Provides a composer package with rules for phpstan/phpstan.
 - [sebastianbergmann/diff](https://github.com/sebastianbergmann/diff) ([9.0.2](https://github.com/sebastianbergmann/diff/releases/tag/9.0.2), 1 week ago) - Diff implementation
-- [signalkraft/mypyllant-component](https://github.com/signalkraft/mypyllant-component) ([v0.9.27](https://github.com/signalkraft/mypyllant-component/releases/tag/v0.9.27), 1 week ago) - Home Assistant component for the myVAILLANT API, controls Vaillant devices such as aroTHERM heatpumps and ecoTEC boilers
 - [php/php-src](https://github.com/php/php-src) ([php-8.5.14](https://github.com/php/php-src/releases/tag/php-8.5.14), 1 week ago) - The PHP Interpreter
 - [sebastianbergmann/complexity](https://github.com/sebastianbergmann/complexity) ([6.0.1](https://github.com/sebastianbergmann/complexity/releases/tag/6.0.1), 1 week ago) - Library for calculating the complexity of PHP code units
 - [sebastianbergmann/comparator](https://github.com/sebastianbergmann/comparator) ([8.4.1](https://github.com/sebastianbergmann/comparator/releases/tag/8.4.1), 1 week ago) - Provides the functionality to compare PHP values for equality.
