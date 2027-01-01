@@ -21,25 +21,25 @@ Maintaining PHPUnit means a new major version every February, keeping up with ev
 
 #### 👷 Check out what I'm currently working on
 
-- [sebastianbergmann/phpunit](https://github.com/sebastianbergmann/phpunit) - The PHP Unit Testing framework. (1 day ago)
-- [sebastianbergmann/php-code-coverage](https://github.com/sebastianbergmann/php-code-coverage) - Library that provides collection, processing, and rendering functionality for PHP code coverage information. (3 days ago)
-- [sebastianbergmann/rattle](https://github.com/sebastianbergmann/rattle) - Coverage-guided fuzzer for PHP code that is built on choice sequences (4 days ago)
-- [sebastianbergmann/phpunit-rattle-corpus](https://github.com/sebastianbergmann/phpunit-rattle-corpus) - PHPUnit test runner extension that copies the counterexamples of falsified properties into the corpus of rattle (4 days ago)
-- [sebastianbergmann/phpstan-rules](https://github.com/sebastianbergmann/phpstan-rules) - Collection of rules for PHPStan (4 days ago)
-- [sebastianbergmann/phpunit-website](https://github.com/sebastianbergmann/phpunit-website) - https://phpunit.de/ (6 days ago)
-- [sebastianbergmann/phpcov](https://github.com/sebastianbergmann/phpcov) - TextUI frontend for php-code-coverage (6 days ago)
-- [sebastianbergmann/sqlite-wrapper](https://github.com/sebastianbergmann/sqlite-wrapper) - Wrapper around PHP&#39;s sqlite3 extension (6 days ago)
-- [sebastianbergmann/global-state](https://github.com/sebastianbergmann/global-state) - Snapshotting of global state, factored out of PHPUnit into a stand-alone component (1 week ago)
-- [sebastianbergmann/csv-parser](https://github.com/sebastianbergmann/csv-parser) - Library for type-safe parsing of CSV files (1 week ago)
+- [sebastianbergmann/mysqli-wrapper](https://github.com/sebastianbergmann/mysqli-wrapper) - Wrapper around PHP&#39;s mysqli extension (today)
+- [sebastianbergmann/rattle](https://github.com/sebastianbergmann/rattle) - Coverage-guided fuzzer for PHP code that is built on choice sequences (today)
+- [sebastianbergmann/php-code-coverage](https://github.com/sebastianbergmann/php-code-coverage) - Library that provides collection, processing, and rendering functionality for PHP code coverage information. (today)
+- [sebastianbergmann/phpstan-rules](https://github.com/sebastianbergmann/phpstan-rules) - Collection of rules for PHPStan (today)
+- [sebastianbergmann/comparator](https://github.com/sebastianbergmann/comparator) - Provides the functionality to compare PHP values for equality. (today)
+- [sebastianbergmann/phpcov](https://github.com/sebastianbergmann/phpcov) - TextUI frontend for php-code-coverage (today)
+- [sebastianbergmann/phpunit-otr-report](https://github.com/sebastianbergmann/phpunit-otr-report) - Generates reports from test result data in the Open Test Reporting (OTR) format produced by PHPUnit (today)
+- [sebastianbergmann/choice-sequence](https://github.com/sebastianbergmann/choice-sequence) - Library for drawing, replaying, shrinking, and storing choice sequences (today)
+- [sebastianbergmann/diff](https://github.com/sebastianbergmann/diff) - Diff implementation (today)
+- [sebastianbergmann/environment](https://github.com/sebastianbergmann/environment) - Provides functionality that helps writing PHP code that has runtime-specific execution paths (today)
 
 ---
 
 #### 🔭 Latest releases I've contributed to
 
+- [sebastianbergmann/phpstan-rules](https://github.com/sebastianbergmann/phpstan-rules) ([1.2.0](https://github.com/sebastianbergmann/phpstan-rules/releases/tag/1.2.0), today) - Collection of rules for PHPStan
 - [signalkraft/mypyllant-component](https://github.com/signalkraft/mypyllant-component) ([v0.9.29](https://github.com/signalkraft/mypyllant-component/releases/tag/v0.9.29), 3 days ago) - Home Assistant component for the myVAILLANT API, controls Vaillant devices such as aroTHERM heatpumps and ecoTEC boilers
 - [sebastianbergmann/phpunit](https://github.com/sebastianbergmann/phpunit) ([13.5.7](https://github.com/sebastianbergmann/phpunit/releases/tag/13.5.7), 3 days ago) - The PHP Unit Testing framework.
 - [sebastianbergmann/php-code-coverage](https://github.com/sebastianbergmann/php-code-coverage) ([14.7.3](https://github.com/sebastianbergmann/php-code-coverage/releases/tag/14.7.3), 3 days ago) - Library that provides collection, processing, and rendering functionality for PHP code coverage information.
-- [sebastianbergmann/phpstan-rules](https://github.com/sebastianbergmann/phpstan-rules) ([1.1.0](https://github.com/sebastianbergmann/phpstan-rules/releases/tag/1.1.0), 4 days ago) - Collection of rules for PHPStan
 - [sebastianbergmann/phpcov](https://github.com/sebastianbergmann/phpcov) ([13.3.2](https://github.com/sebastianbergmann/phpcov/releases/tag/13.3.2), 6 days ago) - TextUI frontend for php-code-coverage
 - [sebastianbergmann/global-state](https://github.com/sebastianbergmann/global-state) ([9.0.3](https://github.com/sebastianbergmann/global-state/releases/tag/9.0.3), 1 week ago) - Snapshotting of global state, factored out of PHPUnit into a stand-alone component
 - [ergebnis/phpstan-rules](https://github.com/ergebnis/phpstan-rules) ([2.21.0](https://github.com/ergebnis/phpstan-rules/releases/tag/2.21.0), 1 week ago) - 👓 Provides a composer package with rules for phpstan/phpstan.
