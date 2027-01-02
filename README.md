@@ -21,10 +21,10 @@ Maintaining PHPUnit means a new major version every February, keeping up with ev
 
 #### 👷 Check out what I'm currently working on
 
-- [sebastianbergmann/sqlite-wrapper](https://github.com/sebastianbergmann/sqlite-wrapper) - Wrapper around PHP&#39;s sqlite3 extension (today)
-- [sebastianbergmann/rattle](https://github.com/sebastianbergmann/rattle) - Coverage-guided fuzzer for PHP code that is built on choice sequences (today)
-- [sebastianbergmann/php-code-coverage](https://github.com/sebastianbergmann/php-code-coverage) - Library that provides collection, processing, and rendering functionality for PHP code coverage information. (today)
 - [sebastianbergmann/phpstan-rules](https://github.com/sebastianbergmann/phpstan-rules) - Collection of rules for PHPStan (today)
+- [sebastianbergmann/rattle](https://github.com/sebastianbergmann/rattle) - Coverage-guided fuzzer for PHP code that is built on choice sequences (today)
+- [sebastianbergmann/phpunit-documentation-english](https://github.com/sebastianbergmann/phpunit-documentation-english) - English Documentation for PHPUnit (today)
+- [sebastianbergmann/php-code-coverage](https://github.com/sebastianbergmann/php-code-coverage) - Library that provides collection, processing, and rendering functionality for PHP code coverage information. (today)
 - [sebastianbergmann/comparator](https://github.com/sebastianbergmann/comparator) - Provides the functionality to compare PHP values for equality. (today)
 - [sebastianbergmann/phpcov](https://github.com/sebastianbergmann/phpcov) - TextUI frontend for php-code-coverage (today)
 - [sebastianbergmann/phpunit-otr-report](https://github.com/sebastianbergmann/phpunit-otr-report) - Generates reports from test result data in the Open Test Reporting (OTR) format produced by PHPUnit (today)
@@ -36,6 +36,7 @@ Maintaining PHPUnit means a new major version every February, keeping up with ev
 
 #### 🔭 Latest releases I've contributed to
 
+- [sebastianbergmann/exporter](https://github.com/sebastianbergmann/exporter) ([8.3.0](https://github.com/sebastianbergmann/exporter/releases/tag/8.3.0), today) - Provides the functionality to export PHP variables for visualization
 - [sebastianbergmann/phpstan-rules](https://github.com/sebastianbergmann/phpstan-rules) ([1.2.1](https://github.com/sebastianbergmann/phpstan-rules/releases/tag/1.2.1), today) - Collection of rules for PHPStan
 - [ergebnis/phpstan-rules](https://github.com/ergebnis/phpstan-rules) ([2.22.0](https://github.com/ergebnis/phpstan-rules/releases/tag/2.22.0), 1 day ago) - 👓 Provides a composer package with rules for phpstan/phpstan.
 - [signalkraft/mypyllant-component](https://github.com/signalkraft/mypyllant-component) ([v0.9.29](https://github.com/signalkraft/mypyllant-component/releases/tag/v0.9.29), 4 days ago) - Home Assistant component for the myVAILLANT API, controls Vaillant devices such as aroTHERM heatpumps and ecoTEC boilers
@@ -45,7 +46,6 @@ Maintaining PHPUnit means a new major version every February, keeping up with ev
 - [sebastianbergmann/global-state](https://github.com/sebastianbergmann/global-state) ([9.0.3](https://github.com/sebastianbergmann/global-state/releases/tag/9.0.3), 1 week ago) - Snapshotting of global state, factored out of PHPUnit into a stand-alone component
 - [sebastianbergmann/diff](https://github.com/sebastianbergmann/diff) ([9.0.2](https://github.com/sebastianbergmann/diff/releases/tag/9.0.2), 1 week ago) - Diff implementation
 - [php/php-src](https://github.com/php/php-src) ([php-8.5.14](https://github.com/php/php-src/releases/tag/php-8.5.14), 2 weeks ago) - The PHP Interpreter
-- [sebastianbergmann/complexity](https://github.com/sebastianbergmann/complexity) ([6.0.1](https://github.com/sebastianbergmann/complexity/releases/tag/6.0.1), 2 weeks ago) - Library for calculating the complexity of PHP code units
 
 ---
 
