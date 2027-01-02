@@ -21,23 +21,23 @@ Maintaining PHPUnit means a new major version every February, keeping up with ev
 
 #### 👷 Check out what I'm currently working on
 
-- [sebastianbergmann/mysqli-wrapper](https://github.com/sebastianbergmann/mysqli-wrapper) - Wrapper around PHP&#39;s mysqli extension (1 day ago)
-- [sebastianbergmann/rattle](https://github.com/sebastianbergmann/rattle) - Coverage-guided fuzzer for PHP code that is built on choice sequences (1 day ago)
-- [sebastianbergmann/php-code-coverage](https://github.com/sebastianbergmann/php-code-coverage) - Library that provides collection, processing, and rendering functionality for PHP code coverage information. (1 day ago)
-- [sebastianbergmann/phpstan-rules](https://github.com/sebastianbergmann/phpstan-rules) - Collection of rules for PHPStan (1 day ago)
-- [sebastianbergmann/comparator](https://github.com/sebastianbergmann/comparator) - Provides the functionality to compare PHP values for equality. (1 day ago)
-- [sebastianbergmann/phpcov](https://github.com/sebastianbergmann/phpcov) - TextUI frontend for php-code-coverage (1 day ago)
-- [sebastianbergmann/phpunit-otr-report](https://github.com/sebastianbergmann/phpunit-otr-report) - Generates reports from test result data in the Open Test Reporting (OTR) format produced by PHPUnit (1 day ago)
-- [sebastianbergmann/choice-sequence](https://github.com/sebastianbergmann/choice-sequence) - Library for drawing, replaying, shrinking, and storing choice sequences (1 day ago)
-- [sebastianbergmann/diff](https://github.com/sebastianbergmann/diff) - Diff implementation (1 day ago)
-- [sebastianbergmann/environment](https://github.com/sebastianbergmann/environment) - Provides functionality that helps writing PHP code that has runtime-specific execution paths (1 day ago)
+- [sebastianbergmann/sqlite-wrapper](https://github.com/sebastianbergmann/sqlite-wrapper) - Wrapper around PHP&#39;s sqlite3 extension (today)
+- [sebastianbergmann/rattle](https://github.com/sebastianbergmann/rattle) - Coverage-guided fuzzer for PHP code that is built on choice sequences (today)
+- [sebastianbergmann/php-code-coverage](https://github.com/sebastianbergmann/php-code-coverage) - Library that provides collection, processing, and rendering functionality for PHP code coverage information. (today)
+- [sebastianbergmann/phpstan-rules](https://github.com/sebastianbergmann/phpstan-rules) - Collection of rules for PHPStan (today)
+- [sebastianbergmann/comparator](https://github.com/sebastianbergmann/comparator) - Provides the functionality to compare PHP values for equality. (today)
+- [sebastianbergmann/phpcov](https://github.com/sebastianbergmann/phpcov) - TextUI frontend for php-code-coverage (today)
+- [sebastianbergmann/phpunit-otr-report](https://github.com/sebastianbergmann/phpunit-otr-report) - Generates reports from test result data in the Open Test Reporting (OTR) format produced by PHPUnit (today)
+- [sebastianbergmann/diff](https://github.com/sebastianbergmann/diff) - Diff implementation (today)
+- [sebastianbergmann/environment](https://github.com/sebastianbergmann/environment) - Provides functionality that helps writing PHP code that has runtime-specific execution paths (today)
+- [sebastianbergmann/choice-sequence](https://github.com/sebastianbergmann/choice-sequence) - Library for drawing, replaying, shrinking, and storing choice sequences (today)
 
 ---
 
 #### 🔭 Latest releases I've contributed to
 
+- [sebastianbergmann/phpstan-rules](https://github.com/sebastianbergmann/phpstan-rules) ([1.2.1](https://github.com/sebastianbergmann/phpstan-rules/releases/tag/1.2.1), today) - Collection of rules for PHPStan
 - [ergebnis/phpstan-rules](https://github.com/ergebnis/phpstan-rules) ([2.22.0](https://github.com/ergebnis/phpstan-rules/releases/tag/2.22.0), 1 day ago) - 👓 Provides a composer package with rules for phpstan/phpstan.
-- [sebastianbergmann/phpstan-rules](https://github.com/sebastianbergmann/phpstan-rules) ([1.2.0](https://github.com/sebastianbergmann/phpstan-rules/releases/tag/1.2.0), 1 day ago) - Collection of rules for PHPStan
 - [signalkraft/mypyllant-component](https://github.com/signalkraft/mypyllant-component) ([v0.9.29](https://github.com/signalkraft/mypyllant-component/releases/tag/v0.9.29), 4 days ago) - Home Assistant component for the myVAILLANT API, controls Vaillant devices such as aroTHERM heatpumps and ecoTEC boilers
 - [sebastianbergmann/phpunit](https://github.com/sebastianbergmann/phpunit) ([13.5.7](https://github.com/sebastianbergmann/phpunit/releases/tag/13.5.7), 4 days ago) - The PHP Unit Testing framework.
 - [sebastianbergmann/php-code-coverage](https://github.com/sebastianbergmann/php-code-coverage) ([14.7.3](https://github.com/sebastianbergmann/php-code-coverage/releases/tag/14.7.3), 4 days ago) - Library that provides collection, processing, and rendering functionality for PHP code coverage information.
